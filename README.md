@@ -17,14 +17,13 @@
 *(Currently mastering Go)*
 ---> 
 #  Hi 👋
-Fullstack Software Engineer specializing in building cross-platform Mobile and Web Applications
+Fullstack Software Engineer building cross-platform Web and Mobile Applications.
 
 ### Technical Stack & Ecosystems
 * **Languages:** TypeScript, JavaScript, C++, Python
-* **Frontend & Mobile:** Vue.js, React Native Expo, React (Next.js), SvelteKit, Tailwind CSS
-* **Backend & Databases:** NestJS, PostgreSQL, Django, REST/GraphQL APIs, SQLite, MongoDB
-* **Cloud & DevOps:** Google Cloud Platform (GCP), Firebase, Docker, Git
-* **Machine Learning:** PyTorch, TensorFlow, WandB
+* **Frontend & Mobile:** Vue.js, React, Nextjs, SvelteKit, React Native Expo, Tailwind CSS
+* **Backend & Databases:** NestJS, Django, REST APIs, PostgreSQL, MySQL, SQLite, Firebase
+* **Cloud & DevOps:** Google Cloud Platform (GCP), Azure , Docker, Git
 
 ### Connect With Me
 * **LinkedIn:** [linkedin.com/in/job-kamwaro](https://linkedin.com/in/job-kamwaro)
